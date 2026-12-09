@@ -9,7 +9,7 @@
 
 <p align="center"><a href="https://nikoapps.github.io">nikoapps.github.io</a></p>
 
-Niko builds small apps for the people mainstream apps leave out: people who can't read, older people and disabled people. Each app does one job, such as telling the time out loud or calling family with one tap. No ads, no tracking, no paywalls. They work offline and are accessible from the start.
+Niko builds small apps for the people mainstream apps leave out: people who can't read, older people and disabled people. An app that works for them works better for everyone, so Niko apps are for anyone who wants a calm phone. Each app does one job, such as telling the time out loud or calling family with one tap. No ads, no tracking, no paywalls. They work offline and are accessible from the start.
 
 ## Principles
 
@@ -26,12 +26,10 @@ Niko builds small apps for the people mainstream apps leave out: people who can'
 
 | | App | What it does | Status |
 | --- | --- | --- | --- |
-| <img src="icon-clock.png" width="40" alt=""> | [Niko Clock](https://nikoapps.github.io/clock/) | Speaks the time on a tap, a shake or every hour | [Test release](https://github.com/NikoApps/Clock/releases/latest) |
-| <img src="icon-dialer.png" width="40" alt=""> | Niko Dialer | Tap a family member's photo to call them | Planned |
-| <img src="icon-reminders.png" width="40" alt=""> | Niko Reminders | Reminders in a family member's recorded voice, with a photo | Planned |
-| <img src="icon-light.png" width="40" alt=""> | Niko Light | A rising tone that tells blind users if a light is on | Planned |
-| <img src="icon-status.png" width="40" alt=""> | Niko Status | One button says battery, signal and airplane mode | Planned |
-| <img src="icon-dayclock.png" width="40" alt=""> | Niko Day Clock | "Tuesday morning" in big words and pictures | Planned |
+| <img src="icon-clock.png" width="40" alt=""> | [Niko Clock](https://nikoapps.github.io/clock/) | Speaks the time on a tap, a shake or every hour. Has a day clock mode | [Test release](https://github.com/NikoApps/Clock/releases/latest) |
+| <img src="icon-dialer.png" width="40" alt=""> | [Niko Dialer](https://nikoapps.github.io/dialer/) | Tap a family member's photo to call them | [Test release](https://github.com/NikoApps/Dialer/releases/latest) |
+| <img src="icon-reminders.png" width="40" alt=""> | [Niko Reminders](https://nikoapps.github.io/reminders/) | Reminders in a family member's recorded voice, with a photo | [Test release](https://github.com/NikoApps/Reminders/releases/latest) |
+| <img src="icon-light.png" width="40" alt=""> | Niko Light | A rising tone that tells blind users if a light is on | In development |
 | <img src="icon-flash.png" width="40" alt=""> | Niko Flash | Flashes the light on calls and messages for older phones | Planned |
 
 Apps are released on GitHub first. Install the APK directly, or add the repo to [Obtainium](https://github.com/ImranR98/Obtainium) to get updates.
@@ -40,7 +38,7 @@ Apps are released on GitHub first. Install the APK directly, or add the repo to 
 
 - **Test.** Try an app with someone who would actually use it and tell us what was hard.
 - **Translate.** Every app should speak and read in as many languages as possible.
-- **Code.** [Niko Clock](https://github.com/NikoApps/Clock) is open. Other apps open when they are released.
+- **Code.** [Clock](https://github.com/NikoApps/Clock), [Dialer](https://github.com/NikoApps/Dialer), [Reminders](https://github.com/NikoApps/Reminders) and the shared [Commons](https://github.com/NikoApps/Commons) are open. Other apps open when they are released.
 - **Spread the word.** Tell disability organisations, carers and families who might benefit.
 
 See [CONTRIBUTING.md](https://github.com/NikoApps/.github/blob/main/CONTRIBUTING.md) to get started.
